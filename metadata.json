@@ -1,0 +1,8 @@
+{
+  "name": "Cursos Douglas Zapata - Academia de Edición",
+  "description": "Plataforma de aprendizaje premium de Douglas Zapata. Cursos de edición de video, post-producción y efectos visuales.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
